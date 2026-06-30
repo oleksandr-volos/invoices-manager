@@ -17,6 +17,14 @@
 ### Вимоги
 - Docker + Docker Compose
 
+### Підготовка середовища
+
+Перед першим запуском потрібно створити Laravel env-файл:
+
+```bash
+cp backend/.env.example backend/.env
+```
+
 ### Запуск одною командою
 
 ```bash
